@@ -1,0 +1,17 @@
+<svg width="1920" height="1080" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+            <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#151816;stop-opacity:1" />
+                <stop offset="100%" style="stop-color:#0F1110;stop-opacity:1" />
+            </linearGradient>
+            <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#C9A227" stroke-width="0.5" opacity="0.1"/>
+            </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#grad)" />
+        <rect width="100%" height="100%" fill="url(#grid)" />
+        <rect x="5%" y="5%" width="90%" height="90%" fill="none" stroke="#C9A227" stroke-width="2" opacity="0.2" />
+        
+        <text x="50%" y="45%" font-family="Arial, sans-serif" font-size="96" fill="#F3F1EC" text-anchor="middle" font-weight="bold">Future Manufacturing</text>
+        <text x="50%" y="55%" font-family="Arial, sans-serif" font-size="48" fill="#C9A227" text-anchor="middle" letter-spacing="2">SCALABLE SYSTEMS</text>
+    </svg>

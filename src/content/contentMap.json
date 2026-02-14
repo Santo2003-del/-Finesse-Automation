@@ -1,0 +1,1769 @@
+{
+    "brand": {
+        "companyName": "Finesse Automations Pvt. Ltd.",
+        "shortName": "Finesse Automations",
+        "tagline": "Industrial Automation • SPM • Conveyors • Customized Machinery",
+        "primaryCTA": "Request a Quote",
+        "secondaryCTA": "View Projects",
+        "logo": "extracted/ppt_s01_b8aae4d654.png",
+        "director": {
+            "name": "Mr. Suraj Deulkar",
+            "phone": "09767173434",
+            "title": "Director"
+        },
+        "contact": {
+            "email": "suraj@finesseautomations.com",
+            "addressLines": [
+                "S NO 74/6, RAJANIGANDHU HSG. SOC",
+                "WALHEKARWADI, CHINCHWAD PUNE",
+                "Pune MH 411033 IN."
+            ]
+        }
+    },
+    "navigation": {
+        "public": [
+            {
+                "label": "Home",
+                "path": "/"
+            },
+            {
+                "label": "About",
+                "path": "/about"
+            },
+            {
+                "label": "Services",
+                "path": "/services"
+            },
+            {
+                "label": "Solutions",
+                "path": "/solutions"
+            },
+            {
+                "label": "Projects",
+                "path": "/projects"
+            },
+            {
+                "label": "Clients",
+                "path": "/clients"
+            },
+            {
+                "label": "Downloads",
+                "path": "/downloads"
+            },
+            {
+                "label": "Contact",
+                "path": "/contact"
+            }
+        ],
+        "utility": [
+            {
+                "label": "Deck",
+                "path": "/deck"
+            },
+            {
+                "label": "Dashboard",
+                "path": "/dashboard"
+            }
+        ]
+    },
+    "pages": {
+        "home": {
+            "meta": {
+                "title": "Finesse Automations – Industrial Automation & SPM Solutions"
+            },
+            "sections": [
+                {
+                    "type": "hero",
+                    "title": "Industrial Automation Solutions Built Around Your Process",
+                    "subtitle": "Our Company FINESSE AUTOMATIONS PRIVATE LIMITED is a manufacturer specializing in the production of special purpose machines, industrial automation solutions, and industrial conveyors. With a dedicated research and development team, we are able to create customized machinery tailored to the specific needs of our clients. Our focus on innovation and quality has enabled us to establish ourselves as a trusted provider of industrial automation solutions in the market.",
+                    "ctaPrimary": {
+                        "label": "Request a Quote",
+                        "href": "/contact#quote"
+                    },
+                    "ctaSecondary": {
+                        "label": "View Projects",
+                        "href": "/projects"
+                    },
+                    "badge": "Manufacturer • R&D-driven • Customized Machinery",
+                    "image": "extracted/ppt_s08_45b6332c08.jpg",
+                    "logo": "extracted/ppt_s01_b8aae4d654.png"
+                },
+                {
+                    "type": "featureCards",
+                    "title": "What We Build",
+                    "items": [
+                        {
+                            "title": "Special Purpose Machines (SPM)",
+                            "desc": "We design and manufacture specialized machines for specific industrial applications to increase productivity, efficiency, and quality.",
+                            "icon": "cpu"
+                        },
+                        {
+                            "title": "Industrial Conveyors",
+                            "desc": "A range of conveyor systems optimized for production flow, reduced labor costs, and increased throughput.",
+                            "icon": "layers"
+                        },
+                        {
+                            "title": "Industrial Automation",
+                            "desc": "Automation solutions for automotive, electronics, pharmaceuticals, food & beverage, and manufacturing plants.",
+                            "icon": "settings"
+                        },
+                        {
+                            "title": "Customized Machinery",
+                            "desc": "R&D team works closely with clients to design machinery tailored to specific needs and requirements.",
+                            "icon": "sparkles"
+                        }
+                    ],
+                    "source": "PDF p5"
+                },
+                {
+                    "type": "servicesGrid",
+                    "title": "Our Great Services",
+                    "items": [
+                        {
+                            "title": "Mechanical Automation",
+                            "desc": ""
+                        },
+                        {
+                            "title": "Research And Development",
+                            "desc": ""
+                        },
+                        {
+                            "title": "Electronic Automation",
+                            "desc": ""
+                        },
+                        {
+                            "title": "Meter Mixing Dispensing (MMD) Machine",
+                            "desc": ""
+                        }
+                    ],
+                    "image": "extracted/ppt_s06_b8aae4d654.png",
+                    "source": "PPT slide 6"
+                },
+                {
+                    "type": "stats",
+                    "title": "Market Snapshot",
+                    "items": [
+                        {
+                            "label": "Indian industrial automation market (2021)",
+                            "value": "USD 10.72B"
+                        },
+                        {
+                            "label": "Expected market size (2027)",
+                            "value": "USD 23.09B"
+                        },
+                        {
+                            "label": "CAGR (forecast period)",
+                            "value": "14.26%"
+                        }
+                    ],
+                    "note": "From company pitch deck",
+                    "source": "PDF p9"
+                },
+                {
+                    "type": "list",
+                    "title": "Target Industries",
+                    "items": [
+                        "Automotive industry",
+                        "Electronics industry",
+                        "Pharmaceuticals industry",
+                        "Food and beverage industry",
+                        "Manufacturing and production plants"
+                    ],
+                    "source": "PDF p9"
+                },
+                {
+                    "type": "list",
+                    "title": "Value Proposition",
+                    "items": [
+                        "Improved productivity and efficiency",
+                        "Customized solutions tailored to specific needs",
+                        "Competitive pricing for customized machinery",
+                        "Skilled maintenance and repair services for",
+                        "machinery"
+                    ],
+                    "source": "PDF p10"
+                },
+                {
+                    "type": "projectsShowcase",
+                    "title": "Selected Projects",
+                    "items": [
+                        {
+                            "id": "3m-india-ltd-ranjangaon",
+                            "client": "3M India Ltd. Ranjangaon",
+                            "title": "3M India Ltd. Ranjangaon",
+                            "media": [
+                                "extracted/ppt_s14_b8aae4d654.png",
+                                "extracted/ppt_s14_fa3b9ba5ea.jpg",
+                                "extracted/ppt_s14_019c935cf5.jpg",
+                                "extracted/ppt_s14_ae9b20a5aa.jpg",
+                                "extracted/ppt_s15_b8aae4d654.png"
+                            ],
+                            "sourceSlides": [
+                                14,
+                                15
+                            ],
+                            "highlights": [
+                                "Heat shrink sleeve cut to length machine.",
+                                "Dia.50mm to Dia.250mm.",
+                                "Length 1m to 3m.",
+                                "With Al Extrusion Safety Fencing.",
+                                "Clit Conveyor for Box Transfer"
+                            ]
+                        },
+                        {
+                            "id": "tata-cancer-hospital-mumbai-bhabha-atomic-research-center",
+                            "client": "TATA Cancer hospital, Mumbai (Bhabha Atomic Research Center)",
+                            "title": "TATA Cancer hospital, Mumbai (Bhabha Atomic Research Center)",
+                            "media": [
+                                "extracted/ppt_s16_b8aae4d654.png",
+                                "extracted/ppt_s16_6029dfcd48.jpg",
+                                "extracted/ppt_s16_ae0dd1a4ae.jpg",
+                                "extracted/ppt_s16_518fff3137.jpg"
+                            ],
+                            "sourceSlides": [
+                                16
+                            ],
+                            "highlights": [
+                                "Automatic Closed Vial Dose Dispensing machine",
+                                "Dose calibration unit (inside radioactive medicine center)",
+                                "XYZ slide for vial pick & place.",
+                                "Vial locating tray."
+                            ]
+                        },
+                        {
+                            "id": "safey-medical-devices-pvt-ltd-chakan",
+                            "client": "Safey Medical Devices Pvt Ltd, Chakan",
+                            "title": "Safey Medical Devices Pvt Ltd, Chakan",
+                            "media": [
+                                "extracted/ppt_s17_b8aae4d654.png",
+                                "extracted/ppt_s17_f3f686ebda.jpg",
+                                "extracted/ppt_s17_687ef3f247.jpg"
+                            ],
+                            "sourceSlides": [
+                                17
+                            ],
+                            "highlights": [
+                                "Incubator filter cut to length machine",
+                                "75x75 piece cutting",
+                                "30 ppm output"
+                            ]
+                        },
+                        {
+                            "id": "parker-hannifins-india-pvt-ltd-nagpur",
+                            "client": "Parker Hannifins India Pvt Ltd. Nagpur.",
+                            "title": "Parker Hannifins India Pvt Ltd. Nagpur.",
+                            "media": [
+                                "extracted/ppt_s18_b8aae4d654.png",
+                                "extracted/ppt_s18_d2363823e6.png",
+                                "extracted/ppt_s18_50cfce1be1.jpg",
+                                "extracted/ppt_s19_b8aae4d654.png"
+                            ],
+                            "sourceSlides": [
+                                18,
+                                19
+                            ],
+                            "highlights": [
+                                "Hose Pipe Cooling System",
+                                "Roll Heating Hose to Cool Winding",
+                                "Hose Dia.Capacity Dia.8mm to 52 mm"
+                            ]
+                        },
+                        {
+                            "id": "starcon-engineers-llp-baramati",
+                            "client": "Starcon Engineers LLP,Baramati.",
+                            "title": "Starcon Engineers LLP,Baramati.",
+                            "media": [
+                                "extracted/ppt_s20_b8aae4d654.png",
+                                "extracted/ppt_s20_92b798d351.jpg",
+                                "extracted/ppt_s20_229c7e6426.jpg",
+                                "extracted/ppt_s21_b8aae4d654.png",
+                                "extracted/ppt_s21_084dd07754.jpg"
+                            ],
+                            "sourceSlides": [
+                                20,
+                                21
+                            ],
+                            "highlights": [
+                                "Material Handling Excellence (R&D)",
+                                "5 Ton Storage Capacity.",
+                                "4 Ton Storage Capacity."
+                            ]
+                        },
+                        {
+                            "id": "accurate-automation-bhosari-pune",
+                            "client": "Accurate Automation,Bhosari,Pune.",
+                            "title": "Accurate Automation,Bhosari,Pune.",
+                            "media": [
+                                "extracted/ppt_s22_b8aae4d654.png",
+                                "extracted/ppt_s22_e421848735.jpg",
+                                "extracted/ppt_s22_780d006baa.jpg",
+                                "extracted/ppt_s23_b8aae4d654.png",
+                                "extracted/ppt_s23_12e32d9795.jpg"
+                            ],
+                            "sourceSlides": [
+                                22,
+                                23
+                            ],
+                            "highlights": [
+                                "Gear Shifting Checking Fixture",
+                                "Torque Checking Fixture",
+                                "High Tension Spring Pressing",
+                                "Bolt Tightening Unit"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "logosGrid",
+                    "title": "Our Valuable Customers",
+                    "images": [
+                        "extracted/ppt_s37_2dadf30ab1.jpg",
+                        "extracted/ppt_s37_44f4449e32.jpg",
+                        "extracted/ppt_s37_99936b72ef.jpg",
+                        "extracted/ppt_s37_26a23c092a.jpg",
+                        "extracted/ppt_s37_cad5b3eed8.jpg",
+                        "extracted/ppt_s37_e793850319.jpg",
+                        "extracted/ppt_s37_aa4a07ad29.jpg",
+                        "extracted/ppt_s37_b437e8db1b.jpg",
+                        "extracted/ppt_s37_b8aae4d654.png",
+                        "extracted/ppt_s37_4397c8d351.jpg",
+                        "extracted/ppt_s37_dca9f8cf79.png",
+                        "extracted/ppt_s37_48b513a400.png",
+                        "extracted/ppt_s37_1b02d494dd.jpg",
+                        "extracted/ppt_s37_1dff18024f.png",
+                        "extracted/ppt_s37_dc4ad28974.jpg",
+                        "extracted/ppt_s37_20aaafc8b3.png",
+                        "extracted/ppt_s37_c271f30ccc.png",
+                        "extracted/ppt_s37_481103e23d.jpg"
+                    ],
+                    "source": "PPT slide 37"
+                },
+                {
+                    "type": "cta",
+                    "title": "Ready to Automate?",
+                    "subtitle": "Tell us your requirement—we’ll propose the right solution and execution plan.",
+                    "primary": {
+                        "label": "Request a Quote",
+                        "href": "/contact#quote"
+                    },
+                    "secondary": {
+                        "label": "See Services",
+                        "href": "/services"
+                    }
+                }
+            ]
+        },
+        "about": {
+            "meta": {
+                "title": "About – Finesse Automations"
+            },
+            "sections": [
+                {
+                    "type": "content",
+                    "title": "Welcome Message",
+                    "body": "Welcome Message",
+                    "image": "office-interior",
+                    "source": "PPT slide 2"
+                },
+                {
+                    "type": "content",
+                    "title": "Our Company",
+                    "body": "FINESSE AUTOMATIONS PRIVATE LIMITED is\na manufacturer specializing in the production of\nspecial purpose machines, industrial automation\nsolutions, and industrial conveyors. With a\ndedicated research and development team, we\nare able to create customized machinery tailored\nto the specific needs of our clients. Our focus on\ninnovation and quality has enabled us to\nestablish ourselves as a trusted provider of\nindustrial automation solutions in the market.",
+                    "image": "mech-automation",
+                    "source": "PDF p2"
+                },
+                {
+                    "type": "twoColumn",
+                    "title": "Vision & Mission",
+                    "left": {
+                        "title": "Vision",
+                        "body": "To be a trusted provider of industrial automation solutions, known for our expertise in customized machinery, advanced technology, and exceptional customer service."
+                    },
+                    "right": {
+                        "title": "Mission",
+                        "body": "To provide high-quality, innovative, and customized industrial automation solutions to our clients and become a leading manufacturer in the industry."
+                    },
+                    "image": "about-vision",
+                    "source": "PDF p3"
+                },
+                {
+                    "type": "problemSolution",
+                    "title": "What Are the Problems?",
+                    "problems": [
+                        "Lack of Customized Solutions",
+                        "Limited Automation",
+                        "Inefficient conveyor systems"
+                    ],
+                    "details": [
+                        "Many companies in various industries struggle with finding machinery that meets their specific needs.",
+                        "Companies may struggle with manual processes or limited automation in their production lines.",
+                        "Inefficient conveyor systems can lead to production delays and losses."
+                    ],
+                    "image": "mech-automation",
+                    "source": "PDF p4"
+                },
+                {
+                    "type": "team",
+                    "title": "Meet Our Best Team",
+                    "members": [
+                        {
+                            "name": "Suraj Sukhadeorao Deulkar",
+                            "role": "Director",
+                            "qualification": "Bachelor Of Engineering In Mechanical"
+                        },
+                        {
+                            "name": "Niket Siddharth Salve",
+                            "role": "Director",
+                            "qualification": "Bachelor Of Engineering In Mechanical"
+                        }
+                    ],
+                    "image": "about-team",
+                    "source": "PDF p13 + PPT slide 3"
+                },
+                {
+                    "type": "imageSection",
+                    "title": "Areas of Expertise",
+                    "image": "automotive",
+                    "source": "PPT slide 4"
+                },
+                {
+                    "type": "imageSection",
+                    "title": "Our Success List",
+                    "image": "extracted/ppt_s05_b8aae4d654.png",
+                    "source": "PPT slide 5"
+                },
+                {
+                    "type": "content",
+                    "title": "Aim to Scale Up & Social Impact",
+                    "body": "Expand our reach in India and globally\nDevelop new and innovative solutions to meet\nevolving industry needs\nContinue to invest in research and development\nto maintain a competitive edge\nAim to Scale Up\nImproved productivity and efficiency can lead\nto job creation and economic growth\nUse of cutting-edge technology and innovative\nsolutions can drive industry advancement\nSkilled maintenance and repair services can\nhelp extend the lifespan of machinery, reducing\nwaste and environmental impact.\nSocial Impact",
+                    "image": "rnd",
+                    "source": "PDF p11"
+                },
+                {
+                    "type": "content",
+                    "title": "Competitors",
+                    "body": "Our competitors will be the one who specializing in\nthe production of special purpose machines, industrial\nautomation solutions, and industrial conveyors may\ninclude other manufacturers of similar machinery and\nequipment, as well as companies providing related\nservices such as engineering and design services for\nindustrial automation solutions.\nCompetitors",
+                    "image": "extracted/pdf_p12_b3402415e0.png",
+                    "source": "PDF p12"
+                },
+                {
+                    "type": "list",
+                    "title": "Advantages of Automation System",
+                    "items": [
+                        "Increased Process Speed with Accuracy.",
+                        "To Reduced Product Cycle Lead Time.",
+                        "Flexibility to Accommodate Multiple Product Changes.",
+                        "Improved Machine Efficiency.",
+                        "Lower Operating Costs will Increase profitability of Organization.",
+                        "Increased Productivity with Quality.",
+                        "Reduce Manual Errors. Minimal Floor Space Requirements.",
+                        "Lower skill operator Requirement to understand work.",
+                        "Improved Process Speed with Consistency.",
+                        "Low Maintenance.",
+                        "Safety and Secure System"
+                    ],
+                    "image": "extracted/ppt_s35_b8aae4d654.png",
+                    "source": "PPT slide 35"
+                },
+                {
+                    "type": "gallery",
+                    "title": "Certificates",
+                    "images": [
+                        "extracted/ppt_s36_b8aae4d654.png",
+                        "extracted/ppt_s36_34193ad28b.jpg",
+                        "extracted/ppt_s36_552e30160f.jpg"
+                    ],
+                    "source": "PPT slide 36"
+                }
+            ]
+        },
+        "services": {
+            "meta": {
+                "title": "Services – Finesse Automations"
+            },
+            "sections": [
+                {
+                    "type": "servicesGrid",
+                    "title": "Our Great Services",
+                    "items": [
+                        {
+                            "title": "Mechanical Automation",
+                            "desc": "",
+                            "image": "mech-automation"
+                        },
+                        {
+                            "title": "Research And Development",
+                            "desc": "",
+                            "image": "rnd"
+                        },
+                        {
+                            "title": "Electronic Automation",
+                            "desc": "",
+                            "image": "electrical-automation"
+                        },
+                        {
+                            "title": "Meter Mixing Dispensing (MMD) Machine",
+                            "desc": "",
+                            "image": "pharma"
+                        }
+                    ],
+                    "image": "service-01",
+                    "source": "PPT slide 6"
+                },
+                {
+                    "type": "gallery",
+                    "title": "Project Capabilities",
+                    "images": [
+                        "automotive",
+                        "mech-automation"
+                    ],
+                    "source": "PPT slide 7"
+                },
+                {
+                    "type": "gallery",
+                    "title": "Mechanical Design & Virtual Concept",
+                    "images": [
+                        "mech-automation",
+                        "rnd",
+                        "automotive",
+                        "electrical-automation"
+                    ],
+                    "source": "PPT slide 8"
+                },
+                {
+                    "type": "content",
+                    "title": "Mechanical Drawings",
+                    "body": "Mechanical Assembly Drawing\nMechanical Part detail Drawing",
+                    "images": [
+                        "mech-automation",
+                        "about-vision"
+                    ],
+                    "source": "PPT slide 9"
+                },
+                {
+                    "type": "gallery",
+                    "title": "Electrical Control System Design & Wiring",
+                    "images": [
+                        "electrical-automation",
+                        "electrical-automation"
+                    ],
+                    "source": "PPT slide 10"
+                },
+                {
+                    "type": "content",
+                    "title": "HMI Design & Development",
+                    "body": "FAPL Will Design and Develop the right operator interface as Required by your project.",
+                    "images": [
+                        "electrical-automation",
+                        "rnd"
+                    ],
+                    "source": "PPT slide 11"
+                },
+                {
+                    "type": "list",
+                    "title": "Mechanical Automation",
+                    "items": [
+                        "Machine (SPM) Building",
+                        "Material Handling Systems",
+                        "Pick N Place",
+                        "Gantry",
+                        "Conveyors",
+                        "Robot Engineering",
+                        "All Types Of Fixtures"
+                    ],
+                    "images": [
+                        "mech-automation",
+                        "automotive"
+                    ],
+                    "source": "PPT slide 12"
+                },
+                {
+                    "type": "list",
+                    "title": "Electronic Automation",
+                    "items": [
+                        "PLC, SCADA, HMI - Retrofit, Installation & Commissioning",
+                        "Vision Systems",
+                        "Machine Integration",
+                        "Robot Interfacing"
+                    ],
+                    "images": [
+                        "electrical-automation",
+                        "electrical-automation",
+                        "electrical-automation"
+                    ],
+                    "source": "PPT slide 13"
+                }
+            ]
+        },
+        "solutions": {
+            "meta": {
+                "title": "Solutions – Finesse Automations"
+            },
+            "sections": [
+                {
+                    "type": "featureCards",
+                    "title": "Solutions",
+                    "items": [
+                        {
+                            "title": "Special Purpose Machines",
+                            "desc": "We design and manufacture specialized machines for specific industrial applications, increasing productivity, efficiency, and quality."
+                        },
+                        {
+                            "title": "Industrial Conveyors",
+                            "desc": "Conveyor systems designed to optimize production flow, reduce labor costs, and increase throughput."
+                        },
+                        {
+                            "title": "Industrial Automation",
+                            "desc": "Automation solutions across automotive, electronics, pharmaceuticals, food & beverage, and more."
+                        },
+                        {
+                            "title": "Customized Machinery",
+                            "desc": "R&D team collaborates with clients to design machinery tailored to specific needs."
+                        }
+                    ],
+                    "image": "extracted/pdf_p05_7657d337b8.png",
+                    "source": "PDF p5"
+                },
+                {
+                    "type": "gallery",
+                    "title": "Our Solutions (Diagrams)",
+                    "images": [
+                        "extracted/pdf_p06_1885874248.png",
+                        "extracted/pdf_p06_35385a3f6a.png",
+                        "extracted/pdf_p06_5904c60e52.png",
+                        "extracted/pdf_p06_94fd7b056a.png",
+                        "extracted/pdf_p06_a128b5e0b8.png",
+                        "extracted/pdf_p06_fe59f2bcdb.png",
+                        "extracted/pdf_p06_ff07c9079b.png",
+                        "extracted/pdf_p07_272b12b889.png",
+                        "extracted/pdf_p07_38720c4641.png",
+                        "extracted/pdf_p07_5e92183e51.png",
+                        "extracted/pdf_p07_b5efd8b7ac.png",
+                        "extracted/pdf_p07_b9788e885d.png",
+                        "extracted/pdf_p07_be1fbef713.png",
+                        "extracted/pdf_p07_c64230644d.png",
+                        "extracted/pdf_p07_ec390c0bfa.png"
+                    ],
+                    "source": "PDF p6–p7"
+                },
+                {
+                    "type": "list",
+                    "title": "Unique Selling Proposition",
+                    "items": [
+                        "Specialization in the production of special purpose machines, industrial automation solutions, and industrial conveyors.",
+                        "Ability to create customized machinery tailored to the specific needs of clients, thanks to a dedicated research and development team.",
+                        "Focus on innovation and quality, which has established the company as a trusted provider of industrial automation solutions in the market.",
+                        "Expertise in industrial automation, which can help clients streamline their operations, increase efficiency, and reduce costs.",
+                        "Flexibility to work with clients across various industries, ability to create customized machinery.",
+                        "Commitment to customer satisfaction, with a focus on delivering high-quality products that meet or exceed clients' expectations."
+                    ],
+                    "source": "PDF p8"
+                },
+                {
+                    "type": "stats",
+                    "title": "Market Size",
+                    "items": [
+                        {
+                            "label": "2021 Market Value",
+                            "value": "USD 10.72B"
+                        },
+                        {
+                            "label": "2027 Expected",
+                            "value": "USD 23.09B"
+                        },
+                        {
+                            "label": "CAGR",
+                            "value": "14.26%"
+                        }
+                    ],
+                    "source": "PDF p9"
+                },
+                {
+                    "type": "list",
+                    "title": "Target Market",
+                    "items": [
+                        "Automotive industry",
+                        "Electronics industry",
+                        "Pharmaceuticals industry",
+                        "Food and beverage industry",
+                        "Manufacturing and production plants"
+                    ],
+                    "source": "PDF p9"
+                },
+                {
+                    "type": "content",
+                    "title": "Value Proposition & Revenue Model",
+                    "body": "Value Proposition\nImproved productivity and efficiency\nCustomized solutions tailored to specific needs\nCompetitive pricing for customized machinery\nSkilled maintenance and repair services for\nmachinery\nRevenue Model\nRevenue from sales of specialized machines,\nautomation solutions, and conveyors\nRevenue from maintenance and repair services\nRevenue from customized machinery design\nand manufacturing",
+                    "image": "extracted/pdf_p10_2208f0312f.png",
+                    "source": "PDF p10"
+                }
+            ]
+        },
+        "projects": {
+            "meta": {
+                "title": "Projects – Finesse Automations"
+            },
+            "sections": [
+                {
+                    "type": "projectsGrid",
+                    "title": "Projects & Case Studies",
+                    "items": [
+                        {
+                            "id": "3m-india-ltd-ranjangaon",
+                            "client": "3M India Ltd. Ranjangaon",
+                            "title": "3M India Ltd. Ranjangaon",
+                            "media": [
+                                "extracted/ppt_s14_b8aae4d654.png",
+                                "extracted/ppt_s14_fa3b9ba5ea.jpg",
+                                "extracted/ppt_s14_019c935cf5.jpg",
+                                "extracted/ppt_s14_ae9b20a5aa.jpg",
+                                "extracted/ppt_s15_b8aae4d654.png"
+                            ],
+                            "sourceSlides": [
+                                14,
+                                15
+                            ],
+                            "highlights": [
+                                "Heat shrink sleeve cut to length machine.",
+                                "Dia.50mm to Dia.250mm.",
+                                "Length 1m to 3m.",
+                                "With Al Extrusion Safety Fencing.",
+                                "Clit Conveyor for Box Transfer"
+                            ]
+                        },
+                        {
+                            "id": "tata-cancer-hospital-mumbai-bhabha-atomic-research-center",
+                            "client": "TATA Cancer hospital, Mumbai (Bhabha Atomic Research Center)",
+                            "title": "TATA Cancer hospital, Mumbai (Bhabha Atomic Research Center)",
+                            "media": [
+                                "extracted/ppt_s16_b8aae4d654.png",
+                                "extracted/ppt_s16_6029dfcd48.jpg",
+                                "extracted/ppt_s16_ae0dd1a4ae.jpg",
+                                "extracted/ppt_s16_518fff3137.jpg"
+                            ],
+                            "sourceSlides": [
+                                16
+                            ],
+                            "highlights": [
+                                "Automatic Closed Vial Dose Dispensing machine",
+                                "Dose calibration unit (inside radioactive medicine center)",
+                                "XYZ slide for vial pick & place.",
+                                "Vial locating tray."
+                            ]
+                        },
+                        {
+                            "id": "safey-medical-devices-pvt-ltd-chakan",
+                            "client": "Safey Medical Devices Pvt Ltd, Chakan",
+                            "title": "Safey Medical Devices Pvt Ltd, Chakan",
+                            "media": [
+                                "extracted/ppt_s17_b8aae4d654.png",
+                                "extracted/ppt_s17_f3f686ebda.jpg",
+                                "extracted/ppt_s17_687ef3f247.jpg"
+                            ],
+                            "sourceSlides": [
+                                17
+                            ],
+                            "highlights": [
+                                "Incubator filter cut to length machine",
+                                "75x75 piece cutting",
+                                "30 ppm output"
+                            ]
+                        },
+                        {
+                            "id": "parker-hannifins-india-pvt-ltd-nagpur",
+                            "client": "Parker Hannifins India Pvt Ltd. Nagpur.",
+                            "title": "Parker Hannifins India Pvt Ltd. Nagpur.",
+                            "media": [
+                                "extracted/ppt_s18_b8aae4d654.png",
+                                "extracted/ppt_s18_d2363823e6.png",
+                                "extracted/ppt_s18_50cfce1be1.jpg",
+                                "extracted/ppt_s19_b8aae4d654.png"
+                            ],
+                            "sourceSlides": [
+                                18,
+                                19
+                            ],
+                            "highlights": [
+                                "Hose Pipe Cooling System",
+                                "Roll Heating Hose to Cool Winding",
+                                "Hose Dia.Capacity Dia.8mm to 52 mm"
+                            ]
+                        },
+                        {
+                            "id": "starcon-engineers-llp-baramati",
+                            "client": "Starcon Engineers LLP,Baramati.",
+                            "title": "Starcon Engineers LLP,Baramati.",
+                            "media": [
+                                "extracted/ppt_s20_b8aae4d654.png",
+                                "extracted/ppt_s20_92b798d351.jpg",
+                                "extracted/ppt_s20_229c7e6426.jpg",
+                                "extracted/ppt_s21_b8aae4d654.png",
+                                "extracted/ppt_s21_084dd07754.jpg"
+                            ],
+                            "sourceSlides": [
+                                20,
+                                21
+                            ],
+                            "highlights": [
+                                "Material Handling Excellence (R&D)",
+                                "5 Ton Storage Capacity.",
+                                "4 Ton Storage Capacity."
+                            ]
+                        },
+                        {
+                            "id": "accurate-automation-bhosari-pune",
+                            "client": "Accurate Automation,Bhosari,Pune.",
+                            "title": "Accurate Automation,Bhosari,Pune.",
+                            "media": [
+                                "extracted/ppt_s22_b8aae4d654.png",
+                                "extracted/ppt_s22_e421848735.jpg",
+                                "extracted/ppt_s22_780d006baa.jpg",
+                                "extracted/ppt_s23_b8aae4d654.png",
+                                "extracted/ppt_s23_12e32d9795.jpg"
+                            ],
+                            "sourceSlides": [
+                                22,
+                                23
+                            ],
+                            "highlights": [
+                                "Gear Shifting Checking Fixture",
+                                "Torque Checking Fixture",
+                                "High Tension Spring Pressing",
+                                "Bolt Tightening Unit"
+                            ]
+                        },
+                        {
+                            "id": "grandiose-automations-chikhali-pune",
+                            "client": "Grandiose Automations,Chikhali,Pune.",
+                            "title": "Grandiose Automations,Chikhali,Pune.",
+                            "media": [
+                                "extracted/ppt_s24_b8aae4d654.png",
+                                "extracted/ppt_s24_a451ad75e8.jpg",
+                                "extracted/ppt_s24_4d3a333fb7.jpg",
+                                "extracted/ppt_s25_b8aae4d654.png",
+                                "extracted/ppt_s25_4d3a333fb7.jpg"
+                            ],
+                            "sourceSlides": [
+                                24,
+                                25
+                            ],
+                            "highlights": [
+                                "Robot cell and gripper design",
+                                "Pay load capacity of robot-210kg.",
+                                "Make of robot-KUKA"
+                            ]
+                        },
+                        {
+                            "id": "sk-enterprises-ahmednagar",
+                            "client": "SK Enterprises,Ahmednagar.",
+                            "title": "SK Enterprises,Ahmednagar.",
+                            "media": [
+                                "extracted/ppt_s26_b8aae4d654.png",
+                                "extracted/ppt_s26_fcadbe9fae.jpg",
+                                "extracted/ppt_s26_a52231d524.jpg",
+                                "extracted/ppt_s26_9b2b5b028d.jpg"
+                            ],
+                            "sourceSlides": [
+                                26
+                            ],
+                            "highlights": [
+                                "Hydraulic Pocket Punching machine.",
+                                "Pocket size 4x5mm.",
+                                "5 No.of variant with different lengths.",
+                                "Fully automatic machine."
+                            ]
+                        },
+                        {
+                            "id": "sk-enterprises-ahilyanagar",
+                            "client": "SK Enterprises,Ahilyanagar.",
+                            "title": "SK Enterprises,Ahilyanagar.",
+                            "media": [
+                                "extracted/ppt_s27_b8aae4d654.png"
+                            ],
+                            "sourceSlides": [
+                                27
+                            ],
+                            "highlights": [
+                                "Hydraulic Pocket Punching machine.",
+                                "Pocket size 4x5mm.",
+                                "5 No.of variant with different lengths.",
+                                "Fully automatic machine."
+                            ]
+                        },
+                        {
+                            "id": "mahindra-mahindra-pvt-ltd-kandivali-mumbai",
+                            "client": "Mahindra&mahindra pvt.ltd,Kandivali, Mumbai.",
+                            "title": "Mahindra&mahindra pvt.ltd,Kandivali, Mumbai.",
+                            "media": [
+                                "extracted/ppt_s28_b8aae4d654.png",
+                                "extracted/ppt_s28_8242f731c7.jpg",
+                                "extracted/ppt_s28_8a06555780.jpg"
+                            ],
+                            "sourceSlides": [
+                                28
+                            ],
+                            "highlights": [
+                                "MB Cap Pressing Machine with conveyor.",
+                                "3 Different model with 14 varient.",
+                                "Hammering mechanism",
+                                "Mahindra tractor engine 2DI,3DI,4DI ."
+                            ]
+                        },
+                        {
+                            "id": "mahindra-mahindra-ltd-ev-plant-chakan",
+                            "client": "Mahindra&mahindra ltd, EV Plant, Chakan.",
+                            "title": "Mahindra&mahindra ltd, EV Plant, Chakan.",
+                            "media": [
+                                "extracted/ppt_s29_b8aae4d654.png",
+                                "extracted/ppt_s29_9cfd995acf.jpg",
+                                "extracted/ppt_s29_ed4a27691c.jpg",
+                                "extracted/ppt_s29_ccef6779cf.jpg",
+                                "extracted/ppt_s30_b8aae4d654.png",
+                                "extracted/ppt_s30_61ba6e8291.jpg",
+                                "extracted/ppt_s30_1f1e7e8c94.jpg",
+                                "extracted/ppt_s30_7cf2733c67.jpg",
+                                "extracted/ppt_s31_b8aae4d654.png"
+                            ],
+                            "sourceSlides": [
+                                29,
+                                30,
+                                31
+                            ],
+                            "highlights": [
+                                "Cell Tape Pasting Line.",
+                                "Pick & Place Fanuc R-2000iC/165F robots- 02Nos.",
+                                "Box Transfer Conveyor- 01Nos.",
+                                "Free flow Conveyor- 02Nos.",
+                                "Tape Pasting Machines-06nos.",
+                                "Vision Inspection Stations."
+                            ]
+                        },
+                        {
+                            "id": "koda-auto-volkswagen-india-private-limited-chakan",
+                            "client": "Škoda Auto Volkswagen India Private Limited, Chakan",
+                            "title": "Škoda Auto Volkswagen India Private Limited, Chakan",
+                            "media": [
+                                "extracted/ppt_s32_b8aae4d654.png",
+                                "extracted/ppt_s32_8ab9609379.jpg",
+                                "extracted/ppt_s32_67b79bae1d.jpg",
+                                "extracted/ppt_s33_b8aae4d654.png",
+                                "extracted/ppt_s34_b8aae4d654.png",
+                                "extracted/ppt_s34_c3815d73e1.jpg"
+                            ],
+                            "sourceSlides": [
+                                32,
+                                33,
+                                34
+                            ],
+                            "highlights": [
+                                "Rare axle ABS sensor Testing unit",
+                                "Roof Rail Pressing Unit"
+                            ]
+                        }
+                    ],
+                    "filters": {
+                        "byClient": [
+                            "3M India Ltd. Ranjangaon",
+                            "TATA Cancer hospital, Mumbai (Bhabha Atomic Research Center)",
+                            "Safey Medical Devices Pvt Ltd, Chakan",
+                            "Parker Hannifins India Pvt Ltd. Nagpur.",
+                            "Starcon Engineers LLP,Baramati.",
+                            "Accurate Automation,Bhosari,Pune.",
+                            "Grandiose Automations,Chikhali,Pune.",
+                            "SK Enterprises,Ahmednagar.",
+                            "SK Enterprises,Ahilyanagar.",
+                            "Mahindra&mahindra pvt.ltd,Kandivali, Mumbai.",
+                            "Mahindra&mahindra ltd, EV Plant, Chakan.",
+                            "Škoda Auto Volkswagen India Private Limited, Chakan"
+                        ]
+                    },
+                    "note": "Project descriptions are taken from the company profile slides. Images are extracted from the PPT."
+                }
+            ]
+        },
+        "clients": {
+            "meta": {
+                "title": "Clients – Finesse Automations"
+            },
+            "sections": [
+                {
+                    "type": "logosGrid",
+                    "title": "Our Valuable Customers",
+                    "images": [
+                        "extracted/ppt_s37_2dadf30ab1.jpg",
+                        "extracted/ppt_s37_44f4449e32.jpg",
+                        "extracted/ppt_s37_99936b72ef.jpg",
+                        "extracted/ppt_s37_26a23c092a.jpg",
+                        "extracted/ppt_s37_cad5b3eed8.jpg",
+                        "extracted/ppt_s37_e793850319.jpg",
+                        "extracted/ppt_s37_aa4a07ad29.jpg",
+                        "extracted/ppt_s37_b437e8db1b.jpg",
+                        "extracted/ppt_s37_b8aae4d654.png",
+                        "extracted/ppt_s37_4397c8d351.jpg",
+                        "extracted/ppt_s37_dca9f8cf79.png",
+                        "extracted/ppt_s37_48b513a400.png",
+                        "extracted/ppt_s37_1b02d494dd.jpg",
+                        "extracted/ppt_s37_1dff18024f.png",
+                        "extracted/ppt_s37_dc4ad28974.jpg",
+                        "extracted/ppt_s37_20aaafc8b3.png",
+                        "extracted/ppt_s37_c271f30ccc.png",
+                        "extracted/ppt_s37_481103e23d.jpg"
+                    ],
+                    "note": "Logos are extracted from the PPT and may include combined logo sheets.",
+                    "source": "PPT slide 37"
+                }
+            ]
+        },
+        "downloads": {
+            "meta": {
+                "title": "Downloads – Finesse Automations"
+            },
+            "sections": [
+                {
+                    "type": "downloads",
+                    "title": "Company Documents",
+                    "items": [
+                        {
+                            "label": "Company Pitch Deck (PDF)",
+                            "fileName": "FINESSE AUTOMATIONS PRIVATE LIMITED (2) (2).pdf",
+                            "note": "Place this file in a public downloads folder if you want it downloadable."
+                        },
+                        {
+                            "label": "Company Profile (PPTX)",
+                            "fileName": "Finesse_Automation_Profile summary.pptx",
+                            "note": "Place this file in a public downloads folder if you want it downloadable."
+                        }
+                    ]
+                },
+                {
+                    "type": "content",
+                    "title": "Thank You",
+                    "body": "For Your Attention",
+                    "images": [
+                        "extracted/pdf_p15_74e874a339.jpeg",
+                        "extracted/pdf_p15_b89c977844.png"
+                    ],
+                    "source": "PDF p15"
+                }
+            ]
+        },
+        "contact": {
+            "meta": {
+                "title": "Contact – Finesse Automations"
+            },
+            "sections": [
+                {
+                    "type": "contactCard",
+                    "title": "Contact Us",
+                    "items": [
+                        {
+                            "label": "Email",
+                            "value": "suraj@finesseautomations.com"
+                        },
+                        {
+                            "label": "Phone",
+                            "value": "09767173434"
+                        },
+                        {
+                            "label": "Address",
+                            "value": "S NO 74/6, RAJANIGANDHU HSG. SOC, WALHEKARWADI, CHINCHWAD PUNE, Pune MH 411033 IN."
+                        }
+                    ],
+                    "image": "extracted/pdf_p14_f34ca6ccb7.jpeg",
+                    "source": "PDF p14 + PPT slide 38"
+                },
+                {
+                    "type": "form",
+                    "id": "quote",
+                    "title": "Request a Quote",
+                    "subtitle": "Share your requirement and we will get back to you.",
+                    "fields": [
+                        {
+                            "name": "name",
+                            "label": "Full Name",
+                            "type": "text",
+                            "required": true
+                        },
+                        {
+                            "name": "company",
+                            "label": "Company Name",
+                            "type": "text",
+                            "required": true
+                        },
+                        {
+                            "name": "email",
+                            "label": "Email",
+                            "type": "email",
+                            "required": true
+                        },
+                        {
+                            "name": "phone",
+                            "label": "Phone",
+                            "type": "text",
+                            "required": false
+                        },
+                        {
+                            "name": "industry",
+                            "label": "Industry",
+                            "type": "text",
+                            "required": false
+                        },
+                        {
+                            "name": "message",
+                            "label": "Requirement Details",
+                            "type": "textarea",
+                            "required": true
+                        }
+                    ],
+                    "submitLabel": "Submit Inquiry",
+                    "apiEndpoint": "/api/leads"
+                },
+                {
+                    "type": "content",
+                    "title": "Message",
+                    "body": "Dear Team,\nThank you for choosing Finesse Automations Pvt. Ltd.\nWe feel honoured that you have choosen us and our valuable product.\nOur company will do the best of our abilities to meet your expectations and provide the service that you require.\nWe are truly excited to do business with you and thank you for putting your trust in our products and services.\nWe are sure that we will be your Fixed Assets once our Services are taken by you. So looking forward for a long and successful partnership.\nSincerely,\nFAPL\nPune",
+                    "source": "PPT slide 38"
+                }
+            ]
+        },
+        "deck": {
+            "meta": {
+                "title": "Deck – Complete Extract (PPT + PDF)"
+            },
+            "sections": [
+                {
+                    "type": "notice",
+                    "title": "Complete Content Archive",
+                    "body": "This page renders every extracted PPT slide and PDF page in order, so nothing from the source documents is missed."
+                },
+                {
+                    "type": "pptSlides",
+                    "title": "PPT Slides (Extracted)",
+                    "slides": [
+                        {
+                            "slide": 1,
+                            "title": "Finesse Automations Pvt. Ltd.",
+                            "content": [
+                                "Welcome",
+                                "Presented By\nMr.Suraj Deulkar\nMr. Niket Salve\nDirector Of Company\nFAPL, Pune.",
+                                "FINESSE AUTOMATIONS PVT. LTD",
+                                "Automation Department",
+                                "Presentation."
+                            ],
+                            "images": [
+                                "extracted/ppt_s01_b8aae4d654.png"
+                            ]
+                        },
+                        {
+                            "slide": 2,
+                            "title": "Welcome Message",
+                            "content": [
+                                "Finesse Automations Pvt. Ltd."
+                            ],
+                            "images": [
+                                "extracted/ppt_s02_b8aae4d654.png"
+                            ]
+                        },
+                        {
+                            "slide": 3,
+                            "title": "Our team members",
+                            "content": [
+                                "Finesse Automations Pvt. Ltd."
+                            ],
+                            "images": [
+                                "extracted/ppt_s03_b8aae4d654.png"
+                            ]
+                        },
+                        {
+                            "slide": 4,
+                            "title": "Areas of Expertise",
+                            "content": [
+                                "Finesse Automations Pvt. Ltd."
+                            ],
+                            "images": [
+                                "extracted/ppt_s04_b8aae4d654.png"
+                            ]
+                        },
+                        {
+                            "slide": 5,
+                            "title": "Our Success List",
+                            "content": [
+                                "Finesse Automations Pvt. Ltd."
+                            ],
+                            "images": [
+                                "extracted/ppt_s05_b8aae4d654.png"
+                            ]
+                        },
+                        {
+                            "slide": 6,
+                            "title": "Our Great Services",
+                            "content": [
+                                "Mechanical Automation",
+                                "Research And Development",
+                                "Electronic Automation",
+                                "Meter Mixing Dispensing\nMMD Machine",
+                                "Finesse Automations Pvt. Ltd."
+                            ],
+                            "images": [
+                                "extracted/ppt_s06_b8aae4d654.png"
+                            ]
+                        },
+                        {
+                            "slide": 7,
+                            "title": "Project Capabilities",
+                            "content": [
+                                "Finesse Automations Pvt. Ltd."
+                            ],
+                            "images": [
+                                "extracted/ppt_s07_b8aae4d654.png",
+                                "extracted/ppt_s07_35bfff3c07.jpg"
+                            ]
+                        },
+                        {
+                            "slide": 8,
+                            "title": "Mechanical Design & Virtual Concept",
+                            "content": [
+                                "Finesse Automations Pvt. Ltd."
+                            ],
+                            "images": [
+                                "extracted/ppt_s08_b8aae4d654.png",
+                                "extracted/ppt_s08_45b6332c08.jpg",
+                                "extracted/ppt_s08_96ca2098be.jpg",
+                                "extracted/ppt_s08_fac4421317.jpg"
+                            ]
+                        },
+                        {
+                            "slide": 9,
+                            "title": "Mechanical Drawings",
+                            "content": [
+                                "Finesse Automations Pvt. Ltd.",
+                                "Mechanical Assembly Drawing",
+                                "Mechanical Part detail Drawing"
+                            ],
+                            "images": [
+                                "extracted/ppt_s09_b8aae4d654.png",
+                                "extracted/ppt_s09_a534568834.jpg"
+                            ]
+                        },
+                        {
+                            "slide": 10,
+                            "title": "Electrical Control Sytem Design & wiring",
+                            "content": [
+                                "Finesse Automations Pvt. Ltd."
+                            ],
+                            "images": [
+                                "extracted/ppt_s10_b8aae4d654.png",
+                                "extracted/ppt_s10_9d31d9bc3d.jpg"
+                            ]
+                        },
+                        {
+                            "slide": 11,
+                            "title": "HMI Design & Development",
+                            "content": [
+                                "Finesse Automations Pvt. Ltd.",
+                                "FAPL Will Design and\nDevelop the right operator interface as\nRequired by your project."
+                            ],
+                            "images": [
+                                "extracted/ppt_s11_b8aae4d654.png",
+                                "extracted/ppt_s11_ee22df0bc1.png"
+                            ]
+                        },
+                        {
+                            "slide": 12,
+                            "title": "Mechanical Automation",
+                            "content": [
+                                "Machine (SPM) Building\nMaterial Handling Systems\nPick N Place\nGantry\nConveyors\nRobot Engineering\nAll Types Of Fixtures",
+                                "Finesse Automations Pvt. Ltd."
+                            ],
+                            "images": [
+                                "extracted/ppt_s12_7c703adb37.png",
+                                "extracted/ppt_s12_b8aae4d654.png"
+                            ]
+                        },
+                        {
+                            "slide": 13,
+                            "title": "Electronic Automation",
+                            "content": [
+                                "PLC, SCADA, HMI - Retrofit, Installation & Commissioning\nVision Systems\nMachine Integration\nRobot Interfacing",
+                                "Finesse Automations Pvt. Ltd."
+                            ],
+                            "images": [
+                                "extracted/ppt_s13_3b311149b7.jpg",
+                                "extracted/ppt_s13_46827a89c9.jpg",
+                                "extracted/ppt_s13_b8aae4d654.png"
+                            ]
+                        },
+                        {
+                            "slide": 14,
+                            "title": "3M India Ltd. Ranjangaon",
+                            "content": [
+                                "Heat shrink sleeve cut to length machine.\nDia.50mm to Dia.250mm.\nLength 1m to 3m.\nWith Al Extrusion Safety Fencing.",
+                                "Finesse Automations Pvt. Ltd."
+                            ],
+                            "images": [
+                                "extracted/ppt_s14_b8aae4d654.png",
+                                "extracted/ppt_s14_fa3b9ba5ea.jpg",
+                                "extracted/ppt_s14_019c935cf5.jpg",
+                                "extracted/ppt_s14_ae9b20a5aa.jpg"
+                            ]
+                        },
+                        {
+                            "slide": 15,
+                            "title": "3M India Ltd. Ranjangaon",
+                            "content": [
+                                "Clit Conveyor for Box Transfer",
+                                "Finesse Automations Pvt. Ltd."
+                            ],
+                            "images": [
+                                "extracted/ppt_s15_b8aae4d654.png"
+                            ]
+                        },
+                        {
+                            "slide": 16,
+                            "title": "TATA Cancer hospital, Mumbai (Bhabha Atomic Research Center)",
+                            "content": [
+                                "Automatic Closed Vial Dose Dispensing machine\nDose calibration unit (inside radioactive medicine center)\nXYZ slide for vial pick & place.\nVial locating tray.",
+                                "Finesse Automations Pvt. Ltd."
+                            ],
+                            "images": [
+                                "extracted/ppt_s16_b8aae4d654.png",
+                                "extracted/ppt_s16_6029dfcd48.jpg",
+                                "extracted/ppt_s16_ae0dd1a4ae.jpg",
+                                "extracted/ppt_s16_518fff3137.jpg"
+                            ]
+                        },
+                        {
+                            "slide": 17,
+                            "title": "Safey Medical Devices Pvt Ltd, Chakan",
+                            "content": [
+                                "Incubator filter cut to length machine\n75x75 piece cutting\n30 ppm output",
+                                "Finesse Automations Pvt. Ltd."
+                            ],
+                            "images": [
+                                "extracted/ppt_s17_b8aae4d654.png",
+                                "extracted/ppt_s17_f3f686ebda.jpg",
+                                "extracted/ppt_s17_687ef3f247.jpg"
+                            ]
+                        },
+                        {
+                            "slide": 18,
+                            "title": "Parker Hannifins India Pvt Ltd. Nagpur.",
+                            "content": [
+                                "Hose Pipe Cooling System\nRoll Heating Hose to Cool Winding\nHose Dia.Capacity Dia.8mm to 52 mm",
+                                "Finesse Automations Pvt. Ltd."
+                            ],
+                            "images": [
+                                "extracted/ppt_s18_b8aae4d654.png",
+                                "extracted/ppt_s18_d2363823e6.png",
+                                "extracted/ppt_s18_50cfce1be1.jpg"
+                            ]
+                        },
+                        {
+                            "slide": 19,
+                            "title": "Parker Hannifins India Pvt Ltd. Nagpur.",
+                            "content": [
+                                "Hose Pipe Cooling System\nRoll Heating Hose to Cool Winding\nHose Dia.Capacity Dia.8mm to 52 mm",
+                                "Finesse Automations Pvt. Ltd."
+                            ],
+                            "images": [
+                                "extracted/ppt_s19_b8aae4d654.png"
+                            ]
+                        },
+                        {
+                            "slide": 20,
+                            "title": "Starcon Engineers LLP,Baramati.",
+                            "content": [
+                                "Finesse Automations Pvt. Ltd.",
+                                "Material Handling Excellence (R&D)\n5 Ton Storage Capacity."
+                            ],
+                            "images": [
+                                "extracted/ppt_s20_b8aae4d654.png",
+                                "extracted/ppt_s20_92b798d351.jpg",
+                                "extracted/ppt_s20_229c7e6426.jpg"
+                            ]
+                        },
+                        {
+                            "slide": 21,
+                            "title": "Starcon Engineers LLP,Baramati.",
+                            "content": [
+                                "Finesse Automations Pvt. Ltd.",
+                                "Material Handling Excellence (R&D)\n4 Ton Storage Capacity."
+                            ],
+                            "images": [
+                                "extracted/ppt_s21_b8aae4d654.png",
+                                "extracted/ppt_s21_084dd07754.jpg"
+                            ]
+                        },
+                        {
+                            "slide": 22,
+                            "title": "Accurate Automation,Bhosari,Pune.",
+                            "content": [
+                                "Finesse Automations Pvt. Ltd.",
+                                "Gear Shifting Checking Fixture"
+                            ],
+                            "images": [
+                                "extracted/ppt_s22_b8aae4d654.png",
+                                "extracted/ppt_s22_e421848735.jpg",
+                                "extracted/ppt_s22_780d006baa.jpg"
+                            ]
+                        },
+                        {
+                            "slide": 23,
+                            "title": "Accurate Automation,Bhosari,Pune.",
+                            "content": [
+                                "Finesse Automations Pvt. Ltd.",
+                                "Torque Checking Fixture\nHigh Tension Spring Pressing\nBolt Tightening Unit"
+                            ],
+                            "images": [
+                                "extracted/ppt_s23_b8aae4d654.png",
+                                "extracted/ppt_s23_12e32d9795.jpg"
+                            ]
+                        },
+                        {
+                            "slide": 24,
+                            "title": "Grandiose Automations,Chikhali,Pune.",
+                            "content": [
+                                "Finesse Automations Pvt. Ltd.",
+                                "Robot cell and gripper design\nPay load capacity of robot-210kg.\nMake of robot-KUKA"
+                            ],
+                            "images": [
+                                "extracted/ppt_s24_b8aae4d654.png",
+                                "extracted/ppt_s24_a451ad75e8.jpg",
+                                "extracted/ppt_s24_4d3a333fb7.jpg"
+                            ]
+                        },
+                        {
+                            "slide": 25,
+                            "title": "Grandiose Automations,Chikhali,Pune.",
+                            "content": [
+                                "Finesse Automations Pvt. Ltd.",
+                                "Robot cell and gripper design\nPay load capacity of robot-210kg.\nMake of robot-KUKA"
+                            ],
+                            "images": [
+                                "extracted/ppt_s25_b8aae4d654.png",
+                                "extracted/ppt_s25_4d3a333fb7.jpg"
+                            ]
+                        },
+                        {
+                            "slide": 26,
+                            "title": "SK Enterprises,Ahmednagar.",
+                            "content": [
+                                "Finesse Automations Pvt. Ltd.",
+                                "Hydraulic Pocket Punching machine.\nPocket size 4x5mm.\n5 No.of variant with different lengths.\nFully automatic machine."
+                            ],
+                            "images": [
+                                "extracted/ppt_s26_b8aae4d654.png",
+                                "extracted/ppt_s26_fcadbe9fae.jpg",
+                                "extracted/ppt_s26_a52231d524.jpg",
+                                "extracted/ppt_s26_9b2b5b028d.jpg"
+                            ]
+                        },
+                        {
+                            "slide": 27,
+                            "title": "SK Enterprises,Ahilyanagar.",
+                            "content": [
+                                "Finesse Automations Pvt. Ltd.",
+                                "Hydraulic Pocket Punching machine.\nPocket size 4x5mm.\n5 No.of variant with different lengths.\nFully automatic machine."
+                            ],
+                            "images": [
+                                "extracted/ppt_s27_b8aae4d654.png"
+                            ]
+                        },
+                        {
+                            "slide": 28,
+                            "title": "Mahindra&mahindra pvt.ltd,Kandivali, Mumbai.",
+                            "content": [
+                                "Finesse Automations Pvt. Ltd.",
+                                "MB Cap Pressing Machine with conveyor.\n3 Different model with 14 varient.\nHammering mechanism\nMahindra tractor engine 2DI,3DI,4DI ."
+                            ],
+                            "images": [
+                                "extracted/ppt_s28_b8aae4d654.png",
+                                "extracted/ppt_s28_8242f731c7.jpg",
+                                "extracted/ppt_s28_8a06555780.jpg"
+                            ]
+                        },
+                        {
+                            "slide": 29,
+                            "title": "Mahindra&mahindra ltd, EV Plant, Chakan.",
+                            "content": [
+                                "Finesse Automations Pvt. Ltd.",
+                                "Cell Tape Pasting Line.\nPick & Place Fanuc R-2000iC/165F robots- 02Nos.\nBox Transfer Conveyor- 01Nos.\nFree flow Conveyor- 02Nos.\nTape Pasting Machines-06nos.\nVision Inspection Stations."
+                            ],
+                            "images": [
+                                "extracted/ppt_s29_b8aae4d654.png",
+                                "extracted/ppt_s29_9cfd995acf.jpg",
+                                "extracted/ppt_s29_ed4a27691c.jpg",
+                                "extracted/ppt_s29_ccef6779cf.jpg"
+                            ]
+                        },
+                        {
+                            "slide": 30,
+                            "title": "Mahindra&mahindra ltd, EV Plant, Chakan.",
+                            "content": [
+                                "Finesse Automations Pvt. Ltd.",
+                                "Cell Tape Pasting Line.\nPick & Place Fanuc R-2000iC/165F robots- 02Nos.\nBox Transfer Conveyor- 01Nos.\nFree flow Conveyor- 02Nos.\nTape Pasting Machines-06nos.\nVision Inspection Stations."
+                            ],
+                            "images": [
+                                "extracted/ppt_s30_b8aae4d654.png",
+                                "extracted/ppt_s30_61ba6e8291.jpg",
+                                "extracted/ppt_s30_1f1e7e8c94.jpg",
+                                "extracted/ppt_s30_7cf2733c67.jpg"
+                            ]
+                        },
+                        {
+                            "slide": 31,
+                            "title": "Mahindra&mahindra ltd, EV Plant, Chakan.",
+                            "content": [
+                                "Finesse Automations Pvt. Ltd.",
+                                "Cell Tape Pasting Line.\nPick & Place Fanuc R-2000iC/165F robots- 02Nos.\nBox Transfer Conveyor- 01Nos.\nFree flow Conveyor- 02Nos.\nTape Pasting Machines-06nos.\nVision Inspection Stations."
+                            ],
+                            "images": [
+                                "extracted/ppt_s31_b8aae4d654.png"
+                            ]
+                        },
+                        {
+                            "slide": 32,
+                            "title": "Škoda Auto Volkswagen India Private Limited, Chakan",
+                            "content": [
+                                "Rare axle ABS sensor Testing unit",
+                                "Finesse Automations Pvt. Ltd."
+                            ],
+                            "images": [
+                                "extracted/ppt_s32_b8aae4d654.png",
+                                "extracted/ppt_s32_8ab9609379.jpg",
+                                "extracted/ppt_s32_67b79bae1d.jpg"
+                            ]
+                        },
+                        {
+                            "slide": 33,
+                            "title": "Škoda Auto Volkswagen India Private Limited, Chakan",
+                            "content": [
+                                "Rare axle ABS sensor Testing unit",
+                                "Finesse Automations Pvt. Ltd."
+                            ],
+                            "images": [
+                                "extracted/ppt_s33_b8aae4d654.png"
+                            ]
+                        },
+                        {
+                            "slide": 34,
+                            "title": "Škoda Auto Volkswagen India Private Limited, Chakan",
+                            "content": [
+                                "Roof Rail Pressing Unit",
+                                "Finesse Automations Pvt. Ltd."
+                            ],
+                            "images": [
+                                "extracted/ppt_s34_b8aae4d654.png",
+                                "extracted/ppt_s34_c3815d73e1.jpg"
+                            ]
+                        },
+                        {
+                            "slide": 35,
+                            "title": "Advantages of Automation System",
+                            "content": [
+                                "Increased Process Speed with Accuracy.\nTo Reduced Product Cycle Lead Time.\nFlexibility to Accommodate Multiple Product Changes.\nImproved Machine Efficiency.\nLower Operating Costs will Increase profitability of Organization.\nIncreased Productivity with Quality.\nReduce Manual Errors. Minimal Floor Space Requirements.\nLower skill operator Requirement to understand work.\nImproved Process Speed with Consistency.\nLow Maintenance.\nSafety and Secure System",
+                                "Finesse Automations Pvt. Ltd."
+                            ],
+                            "images": [
+                                "extracted/ppt_s35_b8aae4d654.png"
+                            ]
+                        },
+                        {
+                            "slide": 36,
+                            "title": "Certificates",
+                            "content": [
+                                "Finesse Automations Pvt. Ltd."
+                            ],
+                            "images": [
+                                "extracted/ppt_s36_b8aae4d654.png",
+                                "extracted/ppt_s36_34193ad28b.jpg",
+                                "extracted/ppt_s36_552e30160f.jpg"
+                            ]
+                        },
+                        {
+                            "slide": 37,
+                            "title": "Our Valuable Customers",
+                            "content": [
+                                "Finesse Automations Pvt. Ltd."
+                            ],
+                            "images": [
+                                "extracted/ppt_s37_2dadf30ab1.jpg",
+                                "extracted/ppt_s37_44f4449e32.jpg",
+                                "extracted/ppt_s37_99936b72ef.jpg",
+                                "extracted/ppt_s37_26a23c092a.jpg",
+                                "extracted/ppt_s37_cad5b3eed8.jpg",
+                                "extracted/ppt_s37_e793850319.jpg",
+                                "extracted/ppt_s37_aa4a07ad29.jpg",
+                                "extracted/ppt_s37_b437e8db1b.jpg",
+                                "extracted/ppt_s37_b8aae4d654.png",
+                                "extracted/ppt_s37_4397c8d351.jpg",
+                                "extracted/ppt_s37_dca9f8cf79.png",
+                                "extracted/ppt_s37_48b513a400.png",
+                                "extracted/ppt_s37_1b02d494dd.jpg",
+                                "extracted/ppt_s37_1dff18024f.png",
+                                "extracted/ppt_s37_dc4ad28974.jpg",
+                                "extracted/ppt_s37_20aaafc8b3.png",
+                                "extracted/ppt_s37_c271f30ccc.png",
+                                "extracted/ppt_s37_481103e23d.jpg"
+                            ]
+                        },
+                        {
+                            "slide": 38,
+                            "title": "Dear Team,\nThank you for choosing Finesse Automations Pvt. Ltd.\nWe feel honoured that you have choosen us and our valuable product.\nOur company will do the best of our abilities to meet your expectations and provide the service that you require.\nWe are truly excited to do business with you and thank you for putting your trust in our products and services.\nWe are sure that we will be your Fixed Assets once our Services are taken by you. So looking forward for a long and successful partnership.\nSincerely,\nFAPL\nPune",
+                            "content": [
+                                "Finesse Automations Pvt. Ltd.",
+                                "Mr.Suraj Deulkar / 09767173434.",
+                                "- Director Of Company -"
+                            ],
+                            "images": [
+                                "extracted/ppt_s38_b8aae4d654.png"
+                            ]
+                        },
+                        {
+                            "slide": 39,
+                            "title": "Get In Touch",
+                            "content": [],
+                            "images": []
+                        }
+                    ]
+                },
+                {
+                    "type": "pdfPages",
+                    "title": "PDF Pages (Extracted)",
+                    "pages": [
+                        {
+                            "page": 1,
+                            "title": "FINESSE AUTOMATIONS",
+                            "text": "PRIVATE LIMITED\nP I T C H D E C K",
+                            "images": [
+                                "extracted/pdf_p01_1c39d06967.png",
+                                "extracted/pdf_p01_b89c977844.png",
+                                "extracted/pdf_p01_e0b728ff5d.png"
+                            ]
+                        },
+                        {
+                            "page": 2,
+                            "title": "Our Company",
+                            "text": "FINESSE AUTOMATIONS PRIVATE LIMITED is\na manufacturer specializing in the production of\nspecial purpose machines, industrial automation\nsolutions, and industrial conveyors. With a\ndedicated research and development team, we\nare able to create customized machinery tailored\nto the specific needs of our clients. Our focus on\ninnovation and quality has enabled us to\nestablish ourselves as a trusted provider of\nindustrial automation solutions in the market.",
+                            "images": [
+                                "extracted/pdf_p02_a01ee0b21e.png"
+                            ]
+                        },
+                        {
+                            "page": 3,
+                            "title": "Vision And Mission",
+                            "text": "\"To be a trusted provider of industrial automation\nsolutions, known for our expertise in customized\nmachinery, advanced technology, and exceptional\ncustomer service.\"\n\"To provide high-quality, innovative,\nand customized industrial automation\nsolutions to our clients and become a\nleading manufacturer in the industry.\"\nVision\nMission",
+                            "images": [
+                                "extracted/pdf_p03_1162774c9a.png"
+                            ]
+                        },
+                        {
+                            "page": 4,
+                            "title": "What Are the",
+                            "text": "Problems?\nMany companies\nin various\nindustries\nstruggle with\nfinding\nmachinery that\nmeets their\nspecific needs.\nCompanies may\nstruggle with\nmanual\nprocesses or\nlimited\nautomation in\ntheir production\nlines.\nConveyor systems are\ncrucial in many\nindustries for the\nsmooth flow of\nmaterials and\nproducts. Inefficient\nconveyor systems can\nlead to production\ndelays and losses.\nLack of\nCustomized\nSolutions\nLimited\nAutomation\nInefficient\nconveyor systems",
+                            "images": [
+                                "extracted/pdf_p04_f61a7e9fc8.png"
+                            ]
+                        },
+                        {
+                            "page": 5,
+                            "title": "Special Purpose",
+                            "text": "Machines\nIndustrial Conveyors\nIndustrial Automation\nCustomized Machinery\nWe design and manufacture specialized machines\nfor\nspecific\nindustrial\napplications,\nwhich\ncan\nincrease productivity, efficiency, and quality.\nWe offer a range of conveyor systems for material\nhandling applications in different industries. Our\nconveyor\nsystems\nare\ndesigned\nto\noptimize\nproduction flow, reduce labor costs, and increase\nthroughput.\nWe\nprovide\nautomation\nsolutions\nfor\nvarious\nindustries,\nincluding\nautomotive,\nelectronics,\npharmaceuticals, food and beverage, and more. Our\nautomation solutions can help streamline processes,\nreduce labor costs, and improve overall efficiency.\nOur research and development team works closely\nwith clients to design and manufacture machinery\ntailored to their specific needs and requirements.\nSolutions",
+                            "images": [
+                                "extracted/pdf_p05_7657d337b8.png"
+                            ]
+                        },
+                        {
+                            "page": 6,
+                            "title": "Our Solutions",
+                            "text": "",
+                            "images": [
+                                "extracted/pdf_p06_1885874248.png",
+                                "extracted/pdf_p06_35385a3f6a.png",
+                                "extracted/pdf_p06_5904c60e52.png",
+                                "extracted/pdf_p06_94fd7b056a.png",
+                                "extracted/pdf_p06_a128b5e0b8.png",
+                                "extracted/pdf_p06_fe59f2bcdb.png",
+                                "extracted/pdf_p06_ff07c9079b.png"
+                            ]
+                        },
+                        {
+                            "page": 7,
+                            "title": "Our Solutions",
+                            "text": "",
+                            "images": [
+                                "extracted/pdf_p07_272b12b889.png",
+                                "extracted/pdf_p07_38720c4641.png",
+                                "extracted/pdf_p07_5e92183e51.png",
+                                "extracted/pdf_p07_b5efd8b7ac.png",
+                                "extracted/pdf_p07_b9788e885d.png",
+                                "extracted/pdf_p07_be1fbef713.png",
+                                "extracted/pdf_p07_c64230644d.png",
+                                "extracted/pdf_p07_ec390c0bfa.png"
+                            ]
+                        },
+                        {
+                            "page": 8,
+                            "title": "01",
+                            "text": "04\n02\n05\n03\n06\nSpecialization in the production of special\npurpose machines, industrial automation\nsolutions, and industrial conveyors.\nUnique Selling Proposition\nAbility to create customized machinery tailored\nto the specific needs of clients, thanks to a\ndedicated research and development team.\nFocus on innovation and quality, which has\nestablished the company as a trusted provider of\nindustrial automation solutions in the market.\nExpertise in industrial automation, which can\nhelp clients streamline their operations, increase\nefficiency, and reduce costs.\nFlexibility to work with clients across various\nindustries, ability to create customized\nmachinery.\nCommitment to customer satisfaction, with a\nfocus on delivering high-quality products that\nmeet or exceed clients' expectations.",
+                            "images": []
+                        },
+                        {
+                            "page": 9,
+                            "title": "Market Size",
+                            "text": "The Indian industrial automation market was valued\nat USD 10.72 billion in 2021, and it is expected to reach\nUSD 23.09 billion by 2027, at a CAGR of 14.26% over\nthe forecast period.\nTarget Market\nAutomotive industry\nElectronics industry\nPharmaceuticals industry\nFood and beverage industry\nManufacturing and production plants",
+                            "images": []
+                        },
+                        {
+                            "page": 10,
+                            "title": "Value Proposition",
+                            "text": "Improved productivity and efficiency\nCustomized solutions tailored to specific needs\nCompetitive pricing for customized machinery\nSkilled maintenance and repair services for\nmachinery\nRevenue Model\nRevenue from sales of specialized machines,\nautomation solutions, and conveyors\nRevenue from maintenance and repair services\nRevenue from customized machinery design\nand manufacturing",
+                            "images": [
+                                "extracted/pdf_p10_2208f0312f.png"
+                            ]
+                        },
+                        {
+                            "page": 11,
+                            "title": "Expand our reach in India and globally",
+                            "text": "Develop new and innovative solutions to meet\nevolving industry needs\nContinue to invest in research and development\nto maintain a competitive edge\nAim to Scale Up\nImproved productivity and efficiency can lead\nto job creation and economic growth\nUse of cutting-edge technology and innovative\nsolutions can drive industry advancement\nSkilled maintenance and repair services can\nhelp extend the lifespan of machinery, reducing\nwaste and environmental impact.\nSocial Impact",
+                            "images": [
+                                "extracted/pdf_p11_4cd6649baf.png"
+                            ]
+                        },
+                        {
+                            "page": 12,
+                            "title": "Our competitors will be the one who specializing in",
+                            "text": "the production of special purpose machines, industrial\nautomation solutions, and industrial conveyors may\ninclude other manufacturers of similar machinery and\nequipment, as well as companies providing related\nservices such as engineering and design services for\nindustrial automation solutions.\nCompetitors",
+                            "images": [
+                                "extracted/pdf_p12_b3402415e0.png"
+                            ]
+                        },
+                        {
+                            "page": 13,
+                            "title": "SURAJ SUKHADEORAO DEULKAR",
+                            "text": "DIRECTOR\nBACHELOR OF ENGINEERING IN\nMECHANICAL\nMeet Our Best Team\nNIKET SIDDHARTH SALVE\nDIRECTOR\nBACHELOR OF ENGINEERING IN\nMECHANICAL",
+                            "images": []
+                        },
+                        {
+                            "page": 14,
+                            "title": "Contact Us",
+                            "text": "suraj@finesseautomations.com\nS NO 74/6, RAJANIGANDHU HSG. SOC\nWALHEKARWADI, CHINCHWAD PUNE\nPune MH 411033 IN.",
+                            "images": [
+                                "extracted/pdf_p14_f34ca6ccb7.jpeg"
+                            ]
+                        },
+                        {
+                            "page": 15,
+                            "title": "Thank You",
+                            "text": "For Your Attention",
+                            "images": [
+                                "extracted/pdf_p15_74e874a339.jpeg",
+                                "extracted/pdf_p15_b89c977844.png"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

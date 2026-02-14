@@ -1,0 +1,58 @@
+{
+    "hero": [
+        "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=2070&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?q=80&w=2006&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1565514020176-db76571b0b00?q=80&w=2070&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?q=80&w=2070&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1535376472810-5d22946585bc?q=80&w=2070&auto=format&fit=crop"
+    ],
+    "services": [
+        "https://images.unsplash.com/photo-1581092160562-40aa08e78837?q=80&w=2070&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1581092335397-9583eb92d232?q=80&w=2070&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1581092918056-0c4c3acd90f9?q=80&w=2070&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?q=80&w=2070&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1581094794329-c8112a89af12?q=80&w=2070&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?q=80&w=2070&auto=format&fit=crop"
+    ],
+    "industries": [
+        "https://images.unsplash.com/photo-1581093588401-fbb62a02f120?q=80&w=2070&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1581093581416-8326937f37ec?q=80&w=2070&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1581093806997-124204d9fa9d?q=80&w=2070&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?q=80&w=2070&auto=format&fit=crop"
+    ],
+    "projects": [
+        "https://images.unsplash.com/photo-1581092160607-ee22621dd758?q=80&w=2070&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1581092162384-8987c1d64718?q=80&w=2070&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0?q=80&w=2070&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1581094288338-2314dddb7ece?q=80&w=2070&auto=format&fit=crop"
+    ],
+    "generic": [
+        "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=2070&auto=format&fit=crop"
+    ],
+    "mesh": [
+        "https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=2070&auto=format&fit=crop"
+    ],
+    "about": [
+        "https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=2070&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=2084&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2069&auto=format&fit=crop"
+    ],
+    "contact": [
+        "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop"
+    ],
+    "mech-automation": [
+        "https://images.unsplash.com/photo-1537462715879-360eeb61a0ad?q=80&w=2006&auto=format&fit=crop"
+    ],
+    "electrical-automation": [
+        "https://images.unsplash.com/photo-1555664424-778a1e5e1b48?q=80&w=2070&auto=format&fit=crop"
+    ],
+    "rnd": [
+        "https://images.unsplash.com/photo-1581093458791-9f302e6838b3?q=80&w=2070&auto=format&fit=crop"
+    ],
+    "pharma": [
+        "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=2030&auto=format&fit=crop"
+    ],
+    "automotive": [
+        "https://images.unsplash.com/photo-1553558362-e6503c5d642b?q=80&w=2070&auto=format&fit=crop"
+    ]
+}

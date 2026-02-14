@@ -1,0 +1,42 @@
+{
+    "hero": [
+        "/fallback/hero-01.svg",
+        "/fallback/hero-02.svg",
+        "/fallback/hero-03.svg",
+        "/fallback/hero-04.svg"
+    ],
+    "services": [
+        "/fallback/service-01.svg",
+        "/fallback/service-02.svg",
+        "/fallback/service-03.svg",
+        "/fallback/service-04.svg",
+        "/fallback/service-05.svg",
+        "/fallback/service-06.svg"
+    ],
+    "industries": [
+        "/fallback/industry-automotive.svg",
+        "/fallback/industry-pharma.svg",
+        "/fallback/industry-electronics.svg",
+        "/fallback/industry-food.svg"
+    ],
+    "projects": [
+        "/fallback/project-01.svg",
+        "/fallback/project-02.svg",
+        "/fallback/project-03.svg",
+        "/fallback/project-04.svg",
+        "/fallback/project-05.svg",
+        "/fallback/project-06.svg"
+    ],
+    "logos": [
+        "/fallback/logo-on-dark.svg"
+    ],
+    "clients": [
+        "/fallback/client-logo-01.svg",
+        "/fallback/client-logo-02.svg",
+        "/fallback/client-logo-03.svg",
+        "/fallback/client-logo-04.svg"
+    ],
+    "generic": [
+        "/fallback/placeholder.svg"
+    ]
+}
